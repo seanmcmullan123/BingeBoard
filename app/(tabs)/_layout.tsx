@@ -38,13 +38,27 @@ export default function TabsLayout() {
     return <Redirect href="/login" />;
   }
 
+  // return (
+  //   <Tabs screenOptions={{ headerShown: false }}>
+  //     <Tabs.Screen name="index" options={{ title: "Home" }} />
+  //     <Tabs.Screen name="towatch" options={{ title: "To Watch" }} />
+  //     <Tabs.Screen name="watched" options={{ title: "Watched" }} />
+  //   </Tabs>
+  // );
+
   return (
-    <Tabs screenOptions={{ headerShown: false }}>
-      <Tabs.Screen name="index" options={{ title: "Home" }} />
-      <Tabs.Screen name="towatch" options={{ title: "To Watch" }} />
-      <Tabs.Screen name="watched" options={{ title: "Watched" }} />
-    </Tabs>
-  );
+  <Tabs
+    screenOptions={{
+      headerShown: false,
+      tabBarStyle: { display: "none" },
+    }}
+  >
+    <Tabs.Screen name="index" options={{ title: "Home" }} />
+    <Tabs.Screen name="towatch" options={{ title: "To Watch" }} />
+    <Tabs.Screen name="watched" options={{ title: "Watched" }} />
+    <Tabs.Screen name="explore" options={{ href: null }} />
+  </Tabs>
+);
 }
 
 
